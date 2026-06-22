@@ -91,11 +91,9 @@ window.profileData = {
 
   // Contact section details
   contact: {
-    parentContactLabel: "Mother / Parent Contact",
+    parentContactLabel: "Mother Contact",
     parentContactNumber: "+91 9600555850",
-    personalContactLabel: "Personal Contact",
-    personalContactNumber: "+91 9543088599",
-    whatsappLink: "https://wa.me/919543088599?text=Assalamu%20Alaikum,%20I%20am%20reaching%20out%20after%20visiting%20Ashiq's%20marriage%20portfolio.",
+    whatsappLink: "https://wa.me/919600555850?text=Assalamu%20Alaikum,%20I%20am%20reaching%20out%20after%20visiting%20Ashiq's%20marriage%20portfolio.",
     emailAddress: "lionelashiq28@gmail.com",
     biodataUrl: "./documents/Ashiq_Matrimonial_Biodata.pdf"
   }
