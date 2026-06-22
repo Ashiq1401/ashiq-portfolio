@@ -49,39 +49,39 @@ window.profileData = {
   // Gallery section photos (4 categories: Formal Portrait, Traditional Attire, Casual Lifestyle, Family/Environment)
   gallery: [
     {
-      title: "Formal Portrait",
+      title: "",
       url: "./assets/images/medad.png",
-      caption: "Formal profile portrait representing a focused outlook."
+      caption: ""
     },
     {
-      title: "Traditional Attire",
+      title: "",
       url: "./assets/images/editnew.png",
-      caption: "Dressed in elegant traditional attire for eid."
+      caption: ""
     },
     {
-      title: "Casual Lifestyle",
-      url: "./assets/images/casual.png",
-      caption: "A casual moment (lol.. on my weight loss journey)."
+      title: "",
+      url: "./assets/images/ride1.png",
+      caption: ""
     },
     {
-      title: "Side Angle",
-      url: "./assets/images/car.png",
-      caption: "A side posture."
+      title: "",
+      url: "./assets/images/ride2.png",
+      caption: ""
     },
     {
-      title: "Travel",
+      title: "",
+      url: "./assets/images/ride3.png",
+      caption: ""
+    },
+    {
+      title: "",
+      url: "./assets/images/ride4.png",
+      caption: ""
+    },
+    {
+      title: "",
       url: "./assets/images/bike.png",
-      caption: "A moment from adventure."
-    },
-    {
-      title: "Football",
-      url: "./assets/images/futbal.png",
-      caption: "A random click from turf."
-    },
-    {
-      title: "Gym",
-      url: "./assets/images/gym.png",
-      caption: "A Pumped shot."
+      caption: ""
     },
     {
       title: "Family Photograph",
