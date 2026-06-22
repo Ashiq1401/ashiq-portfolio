@@ -49,12 +49,12 @@ window.profileData = {
   gallery: [
     {
       title: "",
-      url: "./assets/images/ride5.png",
+      url: "./assets/images/editnew.png",
       caption: ""
     },
     {
       title: "",
-      url: "./assets/images/editnew.png",
+      url: "./assets/images/ride5.png",
       caption: ""
     },
     {
