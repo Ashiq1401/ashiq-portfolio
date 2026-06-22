@@ -29,7 +29,6 @@ window.profileData = {
       { label: "Position", value: "Senior Engineer in Artificial Intelligence" },
       { label: "Company", value: "Tiger Analytics (Hybrid)" },
       { label: "Languages", value: "Tamil, English, Malayalam(can understand and speak a bit)" },
-      { label: "Salary (Monthly)", value: "1,00,000" },
     ]
   },
 
@@ -50,7 +49,7 @@ window.profileData = {
   gallery: [
     {
       title: "",
-      url: "./assets/images/medad.png",
+      url: "./assets/images/ride5.png",
       caption: ""
     },
     {
